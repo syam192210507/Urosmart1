@@ -1,0 +1,28 @@
+═══════════════════════════════════════════════════════
+  🚀 QUICK START: Backend Server
+═══════════════════════════════════════════════════════
+
+The backend server is NOT running. You need to start it.
+
+STEP 1: Open Terminal
+
+STEP 2: Run this command:
+
+    cd /Users/sail/Desktop/UroSmart
+    ./START_BACKEND.sh
+
+STEP 3: Wait for this message:
+
+    🚀 UroSmart Backend running on http://localhost:5000
+    ✅ YOLOv8 model loaded from models/best.pt
+
+STEP 4: Keep that terminal window OPEN
+
+STEP 5: Now run your iOS app in Xcode (Cmd + R)
+
+═══════════════════════════════════════════════════════
+
+The backend MUST be running for detection to work!
+
+If you see errors, check FIX_BACKEND_CONNECTION.md
+

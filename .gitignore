@@ -1,0 +1,81 @@
+# Xcode
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+*.xcworkspace/*
+!*.xcworkspace/xcshareddata/
+DerivedData/
+*.moved-aside
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+xcuserdata/
+*.xccheckout
+*.xcscmblueprint
+
+# Python
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Virtual Environments (recreated on setup)
+backend/venv/
+venv/
+
+# ML Training artifacts
+runs/
+*.log
+training_output.log
+training_pid.txt
+TRAINING_STATUS_NOW.txt
+STOP_TRAINING_NOW.txt
+
+# Database (recreated on first run)
+backend/instance/urosmart.db
+backend/instance/*.db
+
+# Uploads (user data)
+backend/uploads/images/*
+backend/uploads/reports/*
+!backend/uploads/images/.gitkeep
+!backend/uploads/reports/.gitkeep
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+Thumbs.db
+
+# Temporary files
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# Old model files (keep only best.pt)
+yolov8n.pt
+*.pt
+!backend/models/best.pt
+
+# Documentation (keep only essential)
+*.md
+!README.md
+!BACKEND_EXPLAINED.md
+!MODEL_CONNECTION_GUIDE.md
+!SETUP_NEW_MAC.md

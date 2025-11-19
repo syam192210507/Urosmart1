@@ -1,0 +1,13 @@
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 5
+names: ['calcium_oxalate', 'squamous_cells', 'triple_phosphate', 'uric_acid', 'yeast']
+
+roboflow:
+  workspace: doctor-app
+  project: app-iaxyc
+  version: 9
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/doctor-app/app-iaxyc/dataset/9

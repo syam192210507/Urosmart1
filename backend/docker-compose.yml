@@ -1,0 +1,30 @@
+version: '3.8'
+
+services:
+  backend:
+    build: .
+    ports:
+      - "5000:5000"
+    environment:
+      - SECRET_KEY=${SECRET_KEY:-dev-secret-key}
+      - JWT_SECRET_KEY=${JWT_SECRET_KEY:-jwt-secret-key}
+      - DATABASE_URL=${DATABASE_URL:-sqlite:///urosmart.db}
+      - DEBUG=${DEBUG:-True}
+    volumes:
+      - ./uploads:/app/uploads
+      - ./urosmart.db:/app/urosmart.db
+    restart: unless-stopped
+
+  # Optional: PostgreSQL database for production
+  # postgres:
+  #   image: postgres:15-alpine
+  #   environment:
+  #     - POSTGRES_USER=urosmart
+  #     - POSTGRES_PASSWORD=changeme
+  #     - POSTGRES_DB=urosmart
+  #   volumes:
+  #     - postgres_data:/var/lib/postgresql/data
+  #   restart: unless-stopped
+
+# volumes:
+#   postgres_data:
